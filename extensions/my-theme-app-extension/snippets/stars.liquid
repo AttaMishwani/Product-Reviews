@@ -1,0 +1,8 @@
+{%- for i in (1..rating) -%}
+  <span class="star filled">★</span>
+{%- endfor -%}
+
+{%- assign blank_stars = 5 | minus: rating -%}
+{%- for i in (1..blank_stars) -%}
+  <span class="star empty">☆</span>
+{%- endfor -%}

@@ -1,0 +1,125 @@
+.reviews-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: sans-serif;
+  }
+  
+  /* Header */
+  .reviews-header {
+    margin-bottom: 30px;
+  }
+  
+  .reviews-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .reviews-summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .avg-number {
+    font-size: 48px;
+    font-weight: bold;
+  }
+  
+  .avg-total {
+    font-size: 20px;
+    color: #666;
+  }
+  
+  .total-reviews {
+    color: #666;
+    font-size: 14px;
+  }
+  
+  /* Progress Bars */
+  .reviews-breakdown {
+    margin-bottom: 30px;
+  }
+  
+  .progress-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  
+  .star-label {
+    width: 30px;
+    font-size: 14px;
+  }
+  
+  .progress-bar-wrapper {
+    flex: 1;
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid red;
+  }
+  
+  .progress-bar-fill {
+    height: 100%;
+    background-color: #FFD700;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+    border: 1px solid green;
+  }
+  
+  .progress-count {
+    width: 30px;
+    font-size: 12px;
+    color: #666;
+  }
+  
+  /* Review Cards */
+  .reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .review-card {
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+  }
+  
+  .review-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  
+  .reviewer-name {
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  .review-date {
+    color: #666;
+    font-size: 14px;
+  }
+  
+  .review-stars {
+    margin-bottom: 8px;
+    font-size: 18px;
+  }
+  
+  .review-text {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  /* No Reviews */
+  .no-reviews {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+  }
